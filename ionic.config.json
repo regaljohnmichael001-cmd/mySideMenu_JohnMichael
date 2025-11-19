@@ -1,0 +1,7 @@
+{
+  "name": "mySideMenu",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
